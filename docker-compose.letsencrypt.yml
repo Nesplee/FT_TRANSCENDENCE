@@ -1,0 +1,9 @@
+# Ajouté par le Makefile UNIQUEMENT quand DOMAIN est défini dans .env et que le
+# dossier Let's Encrypt de l'hôte existe : nginx y lit le certificat du domaine
+# (voir nginx/docker-entrypoint.sh). Sans ça, le montage n'est pas demandé : Docker
+# tenterait de créer /etc/letsencrypt, ce qui échoue sans droits administrateur.
+
+services:
+  nginx:
+    volumes:
+      - ${LETSENCRYPT_DIR:-/etc/letsencrypt}:/etc/letsencrypt:ro

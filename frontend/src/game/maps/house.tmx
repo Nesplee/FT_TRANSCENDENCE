@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="15" height="10" tilewidth="16" tileheight="16" infinite="0" nextlayerid="9" nextobjectid="7">
+ <tileset firstgid="1" name="Inner" tilewidth="16" tileheight="16" tilecount="1000" columns="40">
+  <image source="../../assets/houses/Inner.png" width="640" height="400"/>
+ </tileset>
+ <tileset firstgid="1001" name="Overworld" tilewidth="16" tileheight="16" tilecount="1440" columns="40">
+  <image source="../../assets/Overworld.png" width="640" height="576"/>
+ </tileset>
+ <layer id="1" name="Ground" width="15" height="10">
+  <data encoding="csv">
+41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,
+41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,
+41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,
+41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,
+41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,
+41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,
+41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,
+41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,
+41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,
+41,41,41,41,41,41,41,41,41,41,41,41,41,41,41
+</data>
+ </layer>
+ <layer id="8" name="Inner" width="15" height="10">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,281,282,282,282,283,
+0,0,0,0,0,0,0,0,0,0,321,322,322,322,323,
+0,0,0,0,0,0,0,0,0,0,321,322,322,322,323,
+0,0,0,0,0,0,0,0,0,0,361,362,362,362,363,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="2" name="Objects" width="15" height="10">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+58,59,0,0,0,0,0,0,0,0,0,91,92,93,0,
+98,99,0,0,0,0,0,0,0,0,0,131,132,133,0,
+138,139,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+489,0,0,0,0,0,0,0,0,0,0,0,0,0,489,
+529,0,0,0,0,0,0,0,0,0,0,0,0,0,529
+</data>
+ </layer>
+ <layer id="3" name="InteractiveVisual" width="15" height="10">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,177,0,0,0,179,
+0,0,0,0,0,0,0,0,0,0,217,0,178,0,219,
+0,0,0,0,0,0,0,0,0,0,257,0,218,0,259,
+0,0,0,0,0,0,0,0,0,0,0,0,258,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,86,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="4" name="Interactive" visible="0">
+  <object id="4" name="door_1" type="door" x="159.71" y="143.688" width="15.913" height="15.9565"/>
+ </objectgroup>
+ <objectgroup id="6" name="PlayerSpawn" visible="0">
+  <object id="2" name="spawn_player_1" type="spawn_player" x="61.3333" y="43.6667">
+   <properties>
+    <property name="facing" value="right"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="6" name="spawn_player_2" type="spawn_player" x="167.333" y="117.667">
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="7" name="NpcSpawn" visible="0">
+  <object id="5" name="npc_spawn_1" type="npc_spawn" x="88.75" y="43.5">
+   <properties>
+    <property name="behaviour" value="idle"/>
+    <property name="facing" value="left"/>
+    <property name="speed" type="int" value="40"/>
+    <property name="type_npc" value="princess"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="5" name="Collision" width="15" height="10" visible="0">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,1755,0,0,0,0,
+1755,1755,0,0,0,0,0,0,0,0,1755,1755,1755,1755,1755,
+1755,1755,0,0,0,0,0,0,0,0,0,1755,1755,1755,0,
+1755,1755,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+1755,0,0,0,0,0,0,0,0,0,0,0,0,0,1755,
+1755,0,0,0,0,0,0,0,0,0,0,0,0,0,1755
+</data>
+ </layer>
+</map>

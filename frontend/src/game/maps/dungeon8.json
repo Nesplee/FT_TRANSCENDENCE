@@ -1,0 +1,798 @@
+{ "compressionlevel":-1,
+ "height":20,
+ "infinite":false,
+ "layers":[
+        {
+         "data":[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+            1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+         "height":20,
+         "id":1,
+         "name":"Ground",
+         "opacity":1,
+         "type":"tilelayer",
+         "visible":true,
+         "width":30,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "data":[1769, 1770, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            1809, 1810, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 208, 209, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            1265, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 248, 249, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            122, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 124, 208, 209, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            162, 163, 163, 163, 163, 163, 163, 163, 163, 163, 163, 163, 163, 164, 248, 249, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            202, 203, 204, 202, 203, 204, 202, 203, 204, 202, 203, 202, 203, 204, 208, 209, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 248, 249, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 208, 209, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 248, 249, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 208, 209, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 248, 249, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 172, 173, 174, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 208, 209, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 212, 213, 214, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 248, 249, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 252, 253, 254, 0],
+         "height":20,
+         "id":2,
+         "name":"Objects",
+         "opacity":1,
+         "type":"tilelayer",
+         "visible":true,
+         "width":30,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "data":[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 251,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 201, 0, 0, 0, 0, 0, 1727, 0, 201, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 241, 0, 0, 0, 1686, 0, 1767, 0, 241, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 1726, 0, 1807, 0, 0, 0, 1265, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            251, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1001, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1298, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+         "height":20,
+         "id":3,
+         "name":"InteractiveVisual",
+         "opacity":1,
+         "type":"tilelayer",
+         "visible":true,
+         "width":30,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "draworder":"topdown",
+         "id":5,
+         "name":"Interactive",
+         "objects":[
+                {
+                 "height":18,
+                 "id":1,
+                 "name":"door_1",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"door",
+                 "visible":true,
+                 "width":16,
+                 "x":0.666667,
+                 "y":271.667
+                }, 
+                {
+                 "height":16.0625,
+                 "id":2,
+                 "name":"door_2",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"door",
+                 "visible":true,
+                 "width":16,
+                 "x":463.938,
+                 "y":80.0625
+                }, 
+                {
+                 "height":16.5455,
+                 "id":7,
+                 "name":"lever_1",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"activated",
+                         "type":"bool",
+                         "value":false
+                        }, 
+                        {
+                         "name":"target",
+                         "type":"string",
+                         "value":"barred_door_1"
+                        }],
+                 "rotation":0,
+                 "type":"lever",
+                 "visible":true,
+                 "width":15.6364,
+                 "x":192,
+                 "y":191.455
+                }, 
+                {
+                 "height":16.5455,
+                 "id":9,
+                 "name":"lever_2",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"activated",
+                         "type":"bool",
+                         "value":false
+                        }, 
+                        {
+                         "name":"target",
+                         "type":"string",
+                         "value":"barred_door_1"
+                        }],
+                 "rotation":0,
+                 "type":"lever",
+                 "visible":true,
+                 "width":15.6364,
+                 "x":0.909073,
+                 "y":143.727
+                }, 
+                {
+                 "height":15.9565,
+                 "id":10,
+                 "name":"switch_1",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"target",
+                         "type":"string",
+                         "value":"chest_1"
+                        }],
+                 "rotation":0,
+                 "type":"switch",
+                 "visible":true,
+                 "width":16,
+                 "x":191.091,
+                 "y":286.385
+                }, 
+                {
+                 "height":15.8182,
+                 "id":14,
+                 "name":"chest_1",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"dropType",
+                         "type":"string",
+                         "value":"coin"
+                        }, 
+                        {
+                         "name":"numberItem",
+                         "type":"int",
+                         "value":5
+                        }, 
+                        {
+                         "name":"opened",
+                         "type":"bool",
+                         "value":false
+                        }],
+                 "rotation":0,
+                 "type":"chest",
+                 "visible":true,
+                 "width":16.5455,
+                 "x":47.4773,
+                 "y":208.278
+                }, 
+                {
+                 "height":15.8182,
+                 "id":16,
+                 "name":"chest_2",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"dropType",
+                         "type":"string",
+                         "value":"coin"
+                        }, 
+                        {
+                         "name":"numberItem",
+                         "type":"int",
+                         "value":5
+                        }, 
+                        {
+                         "name":"opened",
+                         "type":"bool",
+                         "value":false
+                        }],
+                 "rotation":0,
+                 "type":"chest",
+                 "visible":true,
+                 "width":16.5455,
+                 "x":319.061,
+                 "y":272.091
+                }, 
+                {
+                 "height":16.25,
+                 "id":19,
+                 "name":"vase_1",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"broken",
+                         "type":"bool",
+                         "value":false
+                        }, 
+                        {
+                         "name":"dropType",
+                         "type":"string",
+                         "value":"heart"
+                        }, 
+                        {
+                         "name":"numberItem",
+                         "type":"int",
+                         "value":1
+                        }, 
+                        {
+                         "name":"spawnable",
+                         "type":"bool",
+                         "value":true
+                        }],
+                 "rotation":0,
+                 "type":"vase",
+                 "visible":true,
+                 "width":16.3125,
+                 "x":111.938,
+                 "y":16
+                }, 
+                {
+                 "height":32.375,
+                 "id":22,
+                 "name":"barred_door_1",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"opened",
+                         "type":"bool",
+                         "value":false
+                        }],
+                 "rotation":0,
+                 "type":"barred_door",
+                 "visible":true,
+                 "width":16.25,
+                 "x":96,
+                 "y":175.75
+                }],
+         "opacity":1,
+         "type":"objectgroup",
+         "visible":false,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "draworder":"topdown",
+         "id":8,
+         "name":"PlayerSpawn",
+         "objects":[
+                {
+                 "height":0,
+                 "id":17,
+                 "name":"PlayerSpawn",
+                 "opacity":1,
+                 "point":true,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":40,
+                 "y":281
+                }],
+         "opacity":1,
+         "type":"objectgroup",
+         "visible":false,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "draworder":"topdown",
+         "id":6,
+         "name":"EnemySpawn",
+         "objects":[
+                {
+                 "height":0,
+                 "id":3,
+                 "name":"spawn_enemy_1",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
+                        {
+                         "name":"behaviour",
+                         "type":"string",
+                         "value":"patrol_vertical"
+                        }, 
+                        {
+                         "name":"dropChance",
+                         "type":"float",
+                         "value":6
+                        }, 
+                        {
+                         "name":"dropType",
+                         "type":"string",
+                         "value":"coin"
+                        }, 
+                        {
+                         "name":"hp",
+                         "type":"int",
+                         "value":3
+                        }, 
+                        {
+                         "name":"name_enemy",
+                         "type":"string",
+                         "value":"arbok_1"
+                        }, 
+                        {
+                         "name":"spawnable ",
+                         "type":"bool",
+                         "value":true
+                        }, 
+                        {
+                         "name":"speed",
+                         "type":"int",
+                         "value":80
+                        }, 
+                        {
+                         "name":"type_enemy",
+                         "type":"string",
+                         "value":"arbok"
+                        }],
+                 "rotation":0,
+                 "type":"spawn_enemy",
+                 "visible":true,
+                 "width":0,
+                 "x":41.6667,
+                 "y":76
+                }, 
+                {
+                 "height":0,
+                 "id":4,
+                 "name":"spawn_enemy_2",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
+                        {
+                         "name":"behaviour",
+                         "type":"string",
+                         "value":"patrol_vertical"
+                        }, 
+                        {
+                         "name":"dropChance",
+                         "type":"float",
+                         "value":6
+                        }, 
+                        {
+                         "name":"dropType",
+                         "type":"string",
+                         "value":"coin"
+                        }, 
+                        {
+                         "name":"hp",
+                         "type":"int",
+                         "value":3
+                        }, 
+                        {
+                         "name":"name_enemy",
+                         "type":"string",
+                         "value":"arbok_2"
+                        }, 
+                        {
+                         "name":"spawnable ",
+                         "type":"bool",
+                         "value":true
+                        }, 
+                        {
+                         "name":"speed",
+                         "type":"int",
+                         "value":80
+                        }, 
+                        {
+                         "name":"type_enemy",
+                         "type":"string",
+                         "value":"arbok"
+                        }],
+                 "rotation":0,
+                 "type":"spawn_enemy",
+                 "visible":true,
+                 "width":0,
+                 "x":182,
+                 "y":71
+                }, 
+                {
+                 "height":0,
+                 "id":5,
+                 "name":"spawn_enemy_4",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
+                        {
+                         "name":"behaviour",
+                         "type":"string",
+                         "value":"patrol_horizontal"
+                        }, 
+                        {
+                         "name":"dropChance",
+                         "type":"float",
+                         "value":6
+                        }, 
+                        {
+                         "name":"dropType",
+                         "type":"string",
+                         "value":"coin"
+                        }, 
+                        {
+                         "name":"hp",
+                         "type":"int",
+                         "value":3
+                        }, 
+                        {
+                         "name":"name_enemy",
+                         "type":"string",
+                         "value":"arbok_3"
+                        }, 
+                        {
+                         "name":"spawnable ",
+                         "type":"bool",
+                         "value":true
+                        }, 
+                        {
+                         "name":"speed",
+                         "type":"int",
+                         "value":80
+                        }, 
+                        {
+                         "name":"type_enemy",
+                         "type":"string",
+                         "value":"arbok"
+                        }],
+                 "rotation":0,
+                 "type":"spawn_enemy",
+                 "visible":true,
+                 "width":0,
+                 "x":303.333,
+                 "y":210
+                }, 
+                {
+                 "height":0,
+                 "id":6,
+                 "name":"spawn_enemy_3",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
+                        {
+                         "name":"behaviour",
+                         "type":"string",
+                         "value":"wander"
+                        }, 
+                        {
+                         "name":"dropChance",
+                         "type":"float",
+                         "value":6
+                        }, 
+                        {
+                         "name":"dropType",
+                         "type":"string",
+                         "value":"coin"
+                        }, 
+                        {
+                         "name":"hp",
+                         "type":"int",
+                         "value":3
+                        }, 
+                        {
+                         "name":"name_enemy",
+                         "type":"string",
+                         "value":"electrode_2"
+                        }, 
+                        {
+                         "name":"spawnable ",
+                         "type":"bool",
+                         "value":true
+                        }, 
+                        {
+                         "name":"speed",
+                         "type":"int",
+                         "value":80
+                        }, 
+                        {
+                         "name":"type_enemy",
+                         "type":"string",
+                         "value":"electrode"
+                        }],
+                 "rotation":0,
+                 "type":"spawn_enemy",
+                 "visible":true,
+                 "width":0,
+                 "x":340,
+                 "y":59.6667
+                }, 
+                {
+                 "height":0,
+                 "id":15,
+                 "name":"spawn_enemy_5",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
+                        {
+                         "name":"behaviour",
+                         "type":"string",
+                         "value":"patrol_horizontal"
+                        }, 
+                        {
+                         "name":"dropChance",
+                         "type":"float",
+                         "value":6
+                        }, 
+                        {
+                         "name":"dropType",
+                         "type":"string",
+                         "value":"coin"
+                        }, 
+                        {
+                         "name":"hp",
+                         "type":"int",
+                         "value":3
+                        }, 
+                        {
+                         "name":"name_enemy",
+                         "type":"string",
+                         "value":"arbok_4"
+                        }, 
+                        {
+                         "name":"spawnable ",
+                         "type":"bool",
+                         "value":true
+                        }, 
+                        {
+                         "name":"speed",
+                         "type":"int",
+                         "value":80
+                        }, 
+                        {
+                         "name":"type_enemy",
+                         "type":"string",
+                         "value":"arbok"
+                        }],
+                 "rotation":0,
+                 "type":"spawn_enemy",
+                 "visible":true,
+                 "width":0,
+                 "x":432,
+                 "y":232.667
+                }, 
+                {
+                 "height":0,
+                 "id":23,
+                 "name":"spawn_enemy_6",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
+                        {
+                         "name":"behaviour",
+                         "type":"string",
+                         "value":"wander"
+                        }, 
+                        {
+                         "name":"dropChance",
+                         "type":"float",
+                         "value":6
+                        }, 
+                        {
+                         "name":"dropType",
+                         "type":"string",
+                         "value":"coin"
+                        }, 
+                        {
+                         "name":"hp",
+                         "type":"int",
+                         "value":3
+                        }, 
+                        {
+                         "name":"name_enemy",
+                         "type":"string",
+                         "value":"electrode_1"
+                        }, 
+                        {
+                         "name":"spawnable ",
+                         "type":"bool",
+                         "value":true
+                        }, 
+                        {
+                         "name":"speed",
+                         "type":"int",
+                         "value":80
+                        }, 
+                        {
+                         "name":"type_enemy",
+                         "type":"string",
+                         "value":"electrode"
+                        }],
+                 "rotation":0,
+                 "type":"spawn_enemy",
+                 "visible":true,
+                 "width":0,
+                 "x":156.333333333333,
+                 "y":229.333333333333
+                }, 
+                {
+                 "height":0,
+                 "id":25,
+                 "name":"spawn_enemy_7",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
+                        {
+                         "name":"behaviour",
+                         "type":"string",
+                         "value":"wander"
+                        }, 
+                        {
+                         "name":"dropChance",
+                         "type":"float",
+                         "value":6
+                        }, 
+                        {
+                         "name":"dropType",
+                         "type":"string",
+                         "value":"coin"
+                        }, 
+                        {
+                         "name":"hp",
+                         "type":"int",
+                         "value":3
+                        }, 
+                        {
+                         "name":"name_enemy",
+                         "type":"string",
+                         "value":"electrode_1"
+                        }, 
+                        {
+                         "name":"spawnable ",
+                         "type":"bool",
+                         "value":true
+                        }, 
+                        {
+                         "name":"speed",
+                         "type":"int",
+                         "value":80
+                        }, 
+                        {
+                         "name":"type_enemy",
+                         "type":"string",
+                         "value":"electrode"
+                        }],
+                 "rotation":0,
+                 "type":"spawn_enemy",
+                 "visible":true,
+                 "width":0,
+                 "x":130.666666666667,
+                 "y":296
+                }],
+         "opacity":1,
+         "type":"objectgroup",
+         "visible":false,
+         "x":0,
+         "y":0
+        }, 
+        {
+         "data":[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2415, 2415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            2415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2415, 2415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            2415, 2415, 2415, 2415, 2415, 2415, 0, 2415, 2415, 2415, 2415, 2415, 2415, 2415, 2415, 2415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            2415, 2415, 2415, 2415, 2415, 2415, 0, 2415, 2415, 2415, 2415, 2415, 2415, 2415, 2415, 2415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            2415, 2415, 2415, 2415, 2415, 2415, 0, 2415, 2415, 2415, 2415, 2415, 2415, 2415, 2415, 2415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2415, 2415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2415, 2415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2415, 2415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2415, 2415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2415, 2415, 0, 0, 0, 0, 2415, 0, 0, 0, 0, 0, 2375, 2375, 2375, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2415, 2415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2375, 2375, 2375, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2415, 2415, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2375, 2375, 2375, 0],
+         "height":20,
+         "id":7,
+         "name":"Collision",
+         "opacity":1,
+         "type":"tilelayer",
+         "visible":false,
+         "width":30,
+         "x":0,
+         "y":0
+        }],
+ "nextlayerid":9,
+ "nextobjectid":26,
+ "orientation":"orthogonal",
+ "renderorder":"right-down",
+ "tiledversion":"1.12.1",
+ "tileheight":16,
+ "tilesets":[
+        {
+         "columns":40,
+         "firstgid":1,
+         "image":"..\/..\/assets\/dungeon\/cave.png",
+         "imageheight":400,
+         "imagewidth":640,
+         "margin":0,
+         "name":"cave",
+         "spacing":0,
+         "tilecount":1000,
+         "tileheight":16,
+         "tilewidth":16
+        }, 
+        {
+         "columns":33,
+         "firstgid":1001,
+         "image":"..\/..\/assets\/objects\/objects.png",
+         "imageheight":320,
+         "imagewidth":528,
+         "margin":0,
+         "name":"objects",
+         "spacing":0,
+         "tilecount":660,
+         "tileheight":16,
+         "tilewidth":16
+        }, 
+        {
+         "columns":40,
+         "firstgid":1661,
+         "image":"..\/..\/assets\/Overworld.png",
+         "imageheight":576,
+         "imagewidth":640,
+         "margin":0,
+         "name":"Overworld",
+         "spacing":0,
+         "tilecount":1440,
+         "tileheight":16,
+         "tilewidth":16
+        }],
+ "tilewidth":16,
+ "type":"map",
+ "version":"1.10",
+ "width":30
+}

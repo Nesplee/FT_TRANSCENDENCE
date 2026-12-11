@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="26">
+ <editorsettings>
+  <export target="dungeon3.json" format="json"/>
+ </editorsettings>
+ <tileset firstgid="1" name="cave" tilewidth="16" tileheight="16" tilecount="1000" columns="40">
+  <image source="../../assets/dungeon/cave.png" width="640" height="400"/>
+ </tileset>
+ <tileset firstgid="1001" name="objects" tilewidth="16" tileheight="16" tilecount="660" columns="33">
+  <image source="../../assets/objects/objects.png" width="528" height="320"/>
+ </tileset>
+ <tileset firstgid="1661" name="Overworld" tilewidth="16" tileheight="16" tilecount="1440" columns="40">
+  <image source="../../assets/Overworld.png" width="640" height="576"/>
+ </tileset>
+ <layer id="1" name="Ground" width="30" height="20">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+ <layer id="2" name="Objects" width="30" height="20">
+  <data encoding="csv">
+208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,
+248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,
+0,0,0,0,0,0,0,0,0,0,0,208,209,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,248,249,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,208,209,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,248,249,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,208,209,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,248,249,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,208,209,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,248,249,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,208,209,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,248,249,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,208,209,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,248,249,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,208,209,
+248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249,248,249
+</data>
+ </layer>
+ <layer id="3" name="InteractiveVisual" width="30" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1001,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,1298,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,251,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="5" name="Interactive" visible="0">
+  <object id="1" name="door_1" type="door" x="464.091" y="143.545" width="15.8182" height="16.3636">
+   <properties>
+    <property name="target" value="dungeon2"/>
+   </properties>
+  </object>
+  <object id="4" name="switch_1" type="switch" x="175.913" y="143.957" width="16" height="15.9565">
+   <properties>
+    <property name="target" value="spawn_enemy_1, spawn_enemy_2, spawn_enemy_3, spawn_enemy_4, spawn_enemy_5, spawn_enemy_6"/>
+    <property name="target_2" value="chest_2"/>
+   </properties>
+  </object>
+  <object id="18" name="chest_1" type="chest" x="15.8182" y="31.4545" width="16" height="16">
+   <properties>
+    <property name="dropType" value="coin"/>
+    <property name="numberItem" type="int" value="4"/>
+    <property name="opened" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="25" name="chest_2" type="chest" x="127.333" y="32" width="16" height="16">
+   <properties>
+    <property name="dropType" value="coin"/>
+    <property name="numberItem" type="int" value="4"/>
+    <property name="opened" type="bool" value="false"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="6" name="EnemySpawn" visible="0">
+  <object id="12" name="spawn_enemy_1" type="spawn_enemy" x="259.5" y="124.5">
+   <properties>
+    <property name="behaviour" value="patrol_vertical"/>
+    <property name="dropChance" type="float" value="6"/>
+    <property name="dropType" value="coin"/>
+    <property name="hp" type="int" value="3"/>
+    <property name="name_enemy" value="bat_1"/>
+    <property name="spawnable " type="bool" value="false"/>
+    <property name="speed" type="int" value="80"/>
+    <property name="type_enemy" value="bat"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="13" name="spawn_enemy_2" type="spawn_enemy" x="296.5" y="234">
+   <properties>
+    <property name="behaviour" value="patrol_vertical"/>
+    <property name="dropChance" type="float" value="6"/>
+    <property name="dropType" value="coin"/>
+    <property name="hp" type="int" value="3"/>
+    <property name="name_enemy" value="bat_2"/>
+    <property name="spawnable " type="bool" value="false"/>
+    <property name="speed" type="int" value="80"/>
+    <property name="type_enemy" value="bat"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="14" name="spawn_enemy_3" type="spawn_enemy" x="334.5" y="104.5">
+   <properties>
+    <property name="behaviour" value="patrol_vertical"/>
+    <property name="dropChance" type="float" value="6"/>
+    <property name="dropType" value="coin"/>
+    <property name="hp" type="int" value="3"/>
+    <property name="name_enemy" value="bat_3"/>
+    <property name="spawnable " type="bool" value="false"/>
+    <property name="speed" type="int" value="80"/>
+    <property name="type_enemy" value="bat"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="15" name="spawn_enemy_4" type="spawn_enemy" x="366" y="233.5">
+   <properties>
+    <property name="behaviour" value="patrol_verticall"/>
+    <property name="dropChance" type="float" value="6"/>
+    <property name="dropType" value="coin"/>
+    <property name="hp" type="int" value="3"/>
+    <property name="name_enemy" value="bat_1"/>
+    <property name="spawnable " type="bool" value="false"/>
+    <property name="speed" type="int" value="80"/>
+    <property name="type_enemy" value="bat"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="16" name="spawn_enemy_5" type="spawn_enemy" x="394.5" y="90.5">
+   <properties>
+    <property name="behaviour" value="patrol_vertical"/>
+    <property name="dropChance" type="float" value="6"/>
+    <property name="dropType" value="coin"/>
+    <property name="hp" type="int" value="3"/>
+    <property name="name_enemy" value="bat_1"/>
+    <property name="spawnable " type="bool" value="false"/>
+    <property name="speed" type="int" value="80"/>
+    <property name="type_enemy" value="bat"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="17" name="spawn_enemy_6" type="spawn_enemy" x="438" y="232">
+   <properties>
+    <property name="behaviour" value="patrol_vertical"/>
+    <property name="dropChance" type="float" value="6"/>
+    <property name="dropType" value="coin"/>
+    <property name="hp" type="int" value="3"/>
+    <property name="name_enemy" value="bat_1"/>
+    <property name="spawnable " type="bool" value="false"/>
+    <property name="speed" type="int" value="80"/>
+    <property name="type_enemy" value="bat"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="7" name="PlayerSpawn" visible="0">
+  <object id="2" name="PlayerSpawn" x="444.667" y="150.667">
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="4" name="Collision" width="30" height="20" visible="0">
+  <data encoding="csv">
+2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2415,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,
+2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,
+0,2415,0,0,0,0,0,0,0,0,0,2455,2455,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,2455,2455,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,2455,2455,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,2455,2455,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,2455,2455,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,2455,2455,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,2455,2455,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,2455,2455,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,2455,2455,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,2455,2455,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,2455,2455,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,2455,2455,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,
+2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455,2455
+</data>
+ </layer>
+</map>

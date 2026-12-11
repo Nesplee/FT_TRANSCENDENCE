@@ -1,0 +1,5 @@
+export const PARTY_CODE_KEY          = "party-code"
+export const GAME_SESSION_KEY        = "game-session"
+export const RETURN_TO_LOBBY_KEY     = "return-to-lobby"
+export const PARTY_CLOSED_REASON_KEY = "party-closed-reason"
+export const SELECTED_SPRITE_KEY     = "selected-sprite"

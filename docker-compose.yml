@@ -1,0 +1,91 @@
+# PRODUCTION (lancée par make). Le développement est dans docker-compose.dev.yml (make dev).
+
+# Rotation des logs : sans limite, les logs d'un conteneur grossissent sans fin.
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  postgres:
+    image: postgres:15.14
+    container_name: transcendance_db
+    restart: unless-stopped
+    mem_limit: 1g
+    logging: *logging
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    # Aucun port publié : seule la stack interne joint la base (le mode dev
+    # la rouvre sur 127.0.0.1:5433 pour les outils de l'hôte).
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: prod
+    container_name: transcendance_backend
+    restart: unless-stopped
+    mem_limit: 1g
+    logging: *logging
+    depends_on:
+      postgres:
+        condition: service_healthy
+    # Pas de ports : le backend n'est joignable que par nginx. Seules les variables utiles lui
+    # sont transmises ; DATABASE_URL est recomposée depuis POSTGRES_* pour viser le conteneur postgres.
+    environment:
+      - PORT=3000
+      - HOST=0.0.0.0
+      - DATABASE_URL=postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}?schema=public
+      - UPLOADS_DIR=/app/uploads
+      - JWT_SECRET
+      - MAILTRAP_TOKEN
+      - MAIL_FROM_EMAIL
+      - MAIL_FROM_NAME
+      - GITHUB_CLIENT_ID
+      - GITHUB_CLIENT_SECRET
+      - FRONTEND_URL
+    volumes:
+      - uploads:/app/uploads
+    healthcheck:
+      test: ["CMD-SHELL", "node -e \"fetch('http://127.0.0.1:3000/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))\""]
+      interval: 5s
+      timeout: 3s
+      # Premier démarrage lent (migrations, rôle SQL) : les échecs pendant start_period ne comptent pas.
+      retries: 10
+      start_period: 40s
+
+  # Pas de service frontend : il est compilé et servi en fichiers statiques par nginx.
+  nginx:
+    build:
+      # Racine du dépôt : l'image compile le frontend ET embarque la conf nginx.
+      context: .
+      dockerfile: nginx/Dockerfile
+    container_name: transcendance_nginx
+    restart: unless-stopped
+    mem_limit: 256m
+    logging: *logging
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      # 8443 par défaut : à 42, un port < 1024 comme 443 ne peut pas être ouvert.
+      - "${HTTPS_PORT:-8443}:443"
+    environment:
+      - DOMAIN=${DOMAIN:-}
+      - HOST_IP=${HOST_IP:-}
+    volumes:
+      - uploads:/usr/share/nginx/uploads:ro
+
+volumes:
+  postgres_data:
+  uploads:

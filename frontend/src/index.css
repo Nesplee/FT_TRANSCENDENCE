@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@source not "./game/maps";
+@source not "./game/assets";
+@source not "../dist";
+
+@theme {
+  --color-gold: #c8aa50;
+  --color-gold-dim: rgb(200 170 80 / 0.28);
+  --color-gold-bright: #fff3b0;
+  --color-gold-text: #e8d5a0;
+  --color-gold-hover: rgb(200 170 80 / 0.08);
+  --color-gold-active: rgb(200 170 80 / 0.12);
+
+  --color-night: rgb(4 2 10 / 0.88);
+  --color-abyss: #07050f;
+
+  --color-error: #e06868;
+  --color-danger: #ee8888;
+  --color-danger-bright: #ff5555;
+  --color-danger-line: rgb(200 60 60 / 0.5);
+  --color-danger-line-hover: rgb(220 60 60 / 0.8);
+  --color-success: #7fd88f;
+  --color-warn: #e0b862;
+  --color-mint: #7fd8c4;
+
+  --color-online: oklch(87.1% 0.15 154.449);
+  --color-offline: oklch(44.6% 0.03 256.802);
+  --color-muted: oklch(55.1% 0.027 264.364);
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-pixel: "Press Start 2P", monospace;
+  --font-serif: Georgia, serif;
+
+  --shadow-pixel-sm: 2px 2px 0 rgb(0 0 0 / 0.9);
+  --shadow-pixel: 3px 3px 0 rgb(0 0 0 / 0.9);
+  --shadow-pixel-lg: 4px 4px 0 rgb(0 0 0 / 0.9);
+  --shadow-pixel-hover-sm: 2px 2px 0 rgb(160 120 10 / 0.55), 0 0 10px rgb(200 170 80 / 0.2);
+  --shadow-pixel-hover: 3px 3px 0 rgb(160 120 10 / 0.55), 0 0 14px rgb(200 170 80 / 0.2);
+  --shadow-pixel-hover-lg: 4px 4px 0 rgb(160 120 10 / 0.55), 0 0 20px rgb(200 170 80 / 0.25);
+  --shadow-panel: 6px 6px 0 rgb(0 0 0 / 0.95), 0 0 60px rgb(0 0 0 / 0.95), inset 0 1px 0 rgb(255 245 180 / 0.04);
+
+  --text-shadow-glow-error: 0 0 8px rgb(224 104 104 / 0.4);
+  --text-shadow-glow-gold: 0 0 10px rgb(200 170 80 / 0.5);
+  --text-shadow-glow-gold-strong: 0 0 24px rgb(200 170 80 / 0.5);
+
+  --animate-glow-pulse: glow-pulse 2.8s ease-in-out infinite;
+  --animate-shimmer: shimmer 3s linear infinite;
+  --animate-dot-pulse: dot-pulse 1.2s ease-in-out infinite;
+
+  @keyframes glow-pulse {
+    0%, 100% { filter: drop-shadow(0 0 22px rgb(200 170 80 / 0.35)) drop-shadow(0 2px 8px rgb(0 0 0 / 0.8)); }
+    50%      { filter: drop-shadow(0 0 40px rgb(200 170 80 / 0.6)) drop-shadow(0 2px 8px rgb(0 0 0 / 0.8)); }
+  }
+
+  @keyframes shimmer {
+    from { background-position: -150% 0; }
+    to   { background-position: 250% 0; }
+  }
+
+  @keyframes dot-pulse {
+    0%, 100% { opacity: 0.2; }
+    50%      { opacity: 1; }
+  }
+}
+
+@custom-variant nav-compact (@media (max-width: 1000px));
+@custom-variant nav-menu (@media (max-width: 720px));
+@custom-variant nav-full (@media (min-width: 721px));
+@custom-variant team-2col (@media (max-width: 860px));
+@custom-variant phone (@media (max-width: 520px));
+@custom-variant team-1col (@media (max-width: 460px));
+@custom-variant short (@media (max-height: 700px));
+@custom-variant very-short (@media (max-height: 480px));
+
+@layer base {
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@utility scrollbar-gold {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-gold-dim) transparent;
+
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: var(--color-gold-dim);
+    border-radius: 3px;
+  }
+  &::-webkit-scrollbar-thumb:hover {
+    background: var(--color-gold);
+  }
+}

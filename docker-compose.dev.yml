@@ -1,0 +1,43 @@
+# Surcharge de DÉVELOPPEMENT, appliquée par `make dev` par-dessus
+# docker-compose.yml : code monté dans les conteneurs, rechargement à chaud
+# (nodemon côté backend, Vite côté frontend), base accessible depuis l'hôte.
+
+services:
+  postgres:
+    ports:
+      # Bind sur la loopback : la DB ne doit PAS être exposée au réseau
+      - "127.0.0.1:5433:5432"
+
+  backend:
+    build:
+      target: dev
+    environment:
+      NODE_ENV: development
+    volumes:
+      - ./backend:/app/backend
+      # Volume anonyme : garde les node_modules de l'image, que le montage du code masquerait.
+      - /app/backend/node_modules
+      - ./.env:/app/.env:ro
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: transcendance_frontend
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    environment:
+      BACKEND_URL: http://backend:3000
+    volumes:
+      - ./frontend:/app/frontend
+      - /app/frontend/node_modules
+
+  nginx:
+    depends_on:
+      - frontend
+    volumes:
+      - ./nginx/https.conf:/etc/nginx/conf.d/https.conf:ro
+      # En dev, la page d'accueil vient du serveur Vite (HMR), pas du build.
+      - ./nginx/frontend-dev.conf:/etc/nginx/frontend-location.conf:ro

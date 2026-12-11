@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" class="size-full overflow-hidden bg-black">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Zeldou: Play</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/index.css" />
+  </head>
+  <body class="size-full touch-manipulation overflow-hidden bg-black">
+    <div id="connect-overlay" class="fixed inset-0 z-1000 flex flex-col items-center justify-center gap-3.5 bg-[#050308] text-center font-pixel text-gold-text">
+      <div id="connect-overlay-title" class="text-[14px] tracking-[1px] text-gold-bright text-shadow-[3px_3px_0_rgb(0_0_0/0.9)]">LOADING</div>
+      <div>
+        <span class="animate-dot-pulse opacity-20">●</span><span class="animate-dot-pulse opacity-20 [animation-delay:0.2s]">●</span><span class="animate-dot-pulse opacity-20 [animation-delay:0.4s]">●</span>
+      </div>
+      <div id="connect-overlay-progress" class="text-[9px] opacity-85"></div>
+    </div>
+    <div id="game-container" class="fixed inset-0 flex items-center justify-center bg-black [&_canvas]:m-0! [&_canvas]:block [&_canvas]:[image-rendering:crisp-edges]"></div>
+    <div id="minimap-root" class="pointer-events-none fixed inset-0 z-999"></div>
+    <!-- React monte le classement (touche L) ici (hors canvas Phaser) -->
+    <div id="ladder-root"></div>
+    <div id="chat-root" class="pointer-coarse:hidden"></div>
+    <div id="side-root" class="pointer-coarse:hidden"></div>
+    <div id="touch-root" class="hidden pointer-coarse:block"></div>
+    <!-- Confirmations plein écran (quitter la partie, party dissoute) -->
+    <div id="dialog-root"></div>
+    <script type="module" src="/src/game-main.tsx"></script>
+  </body>
+</html>

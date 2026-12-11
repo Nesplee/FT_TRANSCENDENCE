@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 800" width="1420" height="800" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>ft_transcendence : topologie à l'exécution</title>
+  <desc>Le navigateur parle en HTTPS à nginx. nginx route vers le frontend (Vite), le backend (API REST et WebSocket) et sert directement les avatars. Le backend écrit dans Postgres et dans le volume uploads, et appelle Mailtrap et GitHub.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#475569"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker>
+    <marker id="v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker>
+    <style>
+      .t  { font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .h  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+      .s  { font-size: 15px; fill: #334155; }
+      .l  { font-size: 14px; fill: #1e293b; font-weight: 600; }
+      .n  { font-size: 13px; fill: #64748b; }
+      .box { stroke-width: 2.5; rx: 14; }
+      .arr { stroke: #475569; stroke-width: 2.5; fill: none; marker-end: url(#a); }
+    </style>
+  </defs>
+
+  <rect width="1420" height="800" fill="#ffffff"/>
+  <text x="30" y="40" class="t">ft_transcendence · topologie à l'exécution (docker compose)</text>
+
+  <!-- Réseau Docker -->
+  <rect x="300" y="70" width="880" height="690" rx="20" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" stroke-dasharray="10 7"/>
+  <text x="322" y="100" class="h" fill="#475569">Réseau docker compose</text>
+  <text x="322" y="120" class="n">seul nginx publie un port ; backend et frontend ne sont joignables que par lui</text>
+
+  <!-- Navigateur -->
+  <rect x="30" y="290" width="210" height="200" class="box" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="135" y="325" text-anchor="middle" class="h">Navigateur</text>
+  <text x="135" y="355" text-anchor="middle" class="s">React (pages, chat,</text>
+  <text x="135" y="376" text-anchor="middle" class="s">lobby, profil)</text>
+  <text x="135" y="406" text-anchor="middle" class="s">Phaser (le jeu)</text>
+  <text x="135" y="436" text-anchor="middle" class="s">REST + socket.io</text>
+  <text x="135" y="458" text-anchor="middle" class="n">le code du frontend</text>
+  <text x="135" y="476" text-anchor="middle" class="n">s'exécute ICI</text>
+
+  <!-- nginx -->
+  <rect x="340" y="260" width="220" height="260" class="box" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="450" y="295" text-anchor="middle" class="h">nginx</text>
+  <text x="450" y="318" text-anchor="middle" class="s">reverse proxy</text>
+  <text x="450" y="352" text-anchor="middle" class="s">écoute :443 (TLS)</text>
+  <text x="450" y="374" text-anchor="middle" class="s">hôte :8443 (HTTPS_PORT)</text>
+  <text x="450" y="408" text-anchor="middle" class="n">certificat auto-signé</text>
+  <text x="450" y="426" text-anchor="middle" class="n">ou Let's Encrypt</text>
+  <text x="450" y="458" text-anchor="middle" class="n">en-têtes de sécurité,</text>
+  <text x="450" y="476" text-anchor="middle" class="n">Upgrade WebSocket</text>
+
+  <!-- Frontend -->
+  <rect x="760" y="150" width="320" height="150" class="box" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="920" y="185" text-anchor="middle" class="h">frontend :5173</text>
+  <text x="920" y="212" text-anchor="middle" class="s">Vite : sert le code au navigateur</text>
+  <text x="920" y="234" text-anchor="middle" class="s">React 19 + Phaser 4 + TypeScript</text>
+  <text x="920" y="262" text-anchor="middle" class="n">HMR (mode dev)</text>
+
+  <!-- Backend -->
+  <rect x="760" y="350" width="320" height="190" class="box" fill="#fef3c7" stroke="#d97706"/>
+  <text x="920" y="385" text-anchor="middle" class="h">backend :3000</text>
+  <text x="920" y="412" text-anchor="middle" class="s">Node + Express + socket.io</text>
+  <text x="920" y="436" text-anchor="middle" class="s">Prisma (ORM), JWT, sharp, multer</text>
+  <text x="920" y="466" text-anchor="middle" class="l">simulation du jeu à 50 Hz</text>
+  <text x="920" y="488" text-anchor="middle" class="n">(serveur autoritaire : IA, dégâts, butin)</text>
+  <text x="920" y="518" text-anchor="middle" class="n">migrations Prisma au démarrage</text>
+
+  <!-- Postgres -->
+  <rect x="760" y="600" width="320" height="120" class="box" fill="#ccfbf1" stroke="#0d9488"/>
+  <text x="920" y="635" text-anchor="middle" class="h">postgres :5432</text>
+  <text x="920" y="660" text-anchor="middle" class="s">PostgreSQL 15 (comptes, amis, stats)</text>
+  <text x="920" y="684" text-anchor="middle" class="n">volume postgres_data</text>
+  <text x="920" y="704" text-anchor="middle" class="n">hôte : 127.0.0.1:5433 (debug)</text>
+
+  <!-- Volume uploads -->
+  <rect x="340" y="600" width="220" height="120" class="box" fill="#f1f5f9" stroke="#64748b"/>
+  <text x="450" y="635" text-anchor="middle" class="h">volume uploads</text>
+  <text x="450" y="660" text-anchor="middle" class="s">avatars des joueurs</text>
+  <text x="450" y="684" text-anchor="middle" class="n">écrit par le backend,</text>
+  <text x="450" y="702" text-anchor="middle" class="n">lu par nginx</text>
+
+  <!-- Services externes -->
+  <rect x="1240" y="190" width="160" height="90" class="box" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="1320" y="226" text-anchor="middle" class="h">Mailtrap</text>
+  <text x="1320" y="250" text-anchor="middle" class="s">e-mails de</text>
+  <text x="1320" y="268" text-anchor="middle" class="s">vérification</text>
+
+  <rect x="1240" y="400" width="160" height="90" class="box" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="1320" y="436" text-anchor="middle" class="h">GitHub</text>
+  <text x="1320" y="460" text-anchor="middle" class="s">connexion OAuth</text>
+  <text x="1320" y="150" text-anchor="middle" class="n">services externes</text>
+
+  <!-- Flèches -->
+  <!-- navigateur <-> nginx -->
+  <line x1="240" y1="390" x2="338" y2="390" class="arr" marker-start="url(#a)"/>
+  <text x="289" y="378" text-anchor="middle" class="l">HTTPS</text>
+
+  <!-- nginx -> frontend -->
+  <path d="M560 310 L660 310 L660 225 L758 225" class="arr"/>
+  <text x="668" y="206" class="l">/  (le reste)</text>
+  <text x="668" y="326" class="n">pages, JS, HMR</text>
+
+  <!-- nginx <-> backend -->
+  <line x1="560" y1="420" x2="758" y2="420" class="arr" marker-start="url(#a)"/>
+  <text x="660" y="400" text-anchor="middle" class="l">/api/*</text>
+  <text x="660" y="440" text-anchor="middle" class="l">/socket.io/</text>
+  <text x="660" y="458" text-anchor="middle" class="n">(WebSocket)</text>
+
+  <!-- frontend (proxy Vite) -> backend -->
+  <line x1="840" y1="300" x2="840" y2="348" class="arr" stroke-dasharray="7 5"/>
+  <text x="852" y="322" class="l">proxy Vite : /api, /socket.io</text>
+  <text x="852" y="340" class="n">vers BACKEND_URL (accès direct :5173)</text>
+
+  <!-- uploads -> nginx -->
+  <line x1="450" y1="600" x2="450" y2="522" class="arr"/>
+  <text x="462" y="556" class="l">/uploads/*</text>
+  <text x="462" y="574" class="n">lecture seule, cache 7 j</text>
+
+  <!-- backend -> uploads -->
+  <path d="M760 500 L640 500 L640 660 L562 660" class="arr"/>
+  <text x="648" y="560" class="l">écrit les</text>
+  <text x="648" y="578" class="l">avatars</text>
+
+  <!-- backend -> postgres -->
+  <line x1="920" y1="540" x2="920" y2="598" class="arr" stroke="#0f766e" marker-end="url(#g)"/>
+  <text x="934" y="575" class="l">Prisma (SQL)</text>
+
+  <!-- backend -> externes -->
+  <path d="M1080 400 L1160 400 L1160 235 L1238 235" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#v)"/>
+  <text x="1168" y="318" class="n">API</text>
+  <line x1="1080" y1="450" x2="1238" y2="450" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#v)"/>
+  <text x="1160" y="438" text-anchor="middle" class="n">token</text>
+
+  <!-- Légende -->
+  <g transform="translate(1200 560)">
+    <text x="0" y="0" class="h">Légende</text>
+    <line x1="0" y1="24" x2="50" y2="24" class="arr"/>
+    <text x="62" y="29" class="s">flux de données</text>
+    <line x1="0" y1="54" x2="50" y2="54" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#v)"/>
+    <text x="62" y="59" class="s">appel externe</text>
+    <rect x="0" y="76" width="50" height="22" rx="5" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="62" y="93" class="s">réseau Docker</text>
+  </g>
+
+  <text x="30" y="785" class="n">Source : docker-compose.yml et nginx/https.conf. Tout tourne en mode dev (Vite dev server, nodemon) ; il n'existe pas encore de configuration production.</text>
+</svg>

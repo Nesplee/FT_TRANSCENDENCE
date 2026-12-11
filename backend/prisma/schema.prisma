@@ -1,0 +1,128 @@
+generator client {
+	provider		= "prisma-client-js"
+}
+
+datasource db {
+	provider	= "postgresql"
+}
+
+enum FriendshipStatus {
+	PENDING
+	ACCEPTED
+	BLOCKED
+}
+
+enum GameMode {
+	SOLO
+	MULTI
+}
+
+enum MatchResult {
+	CLEARED
+	WIPED
+}
+
+model	Friendship {
+	id			Int				 	@id	@default(autoincrement())
+	senderId	Int
+	// Cascade : une amitié avec un compte supprimé n'a pas de sens (rien à préserver, contrairement à MatchStat).
+	sender		User				@relation("FriendSender", fields: [senderId], references: [id], onDelete: Cascade)
+	receiverId	Int
+	receiver	User				@relation("FriendReceiver", fields: [receiverId], references: [id], onDelete: Cascade)
+	status		FriendshipStatus	@default(PENDING)
+	createdAt	DateTime			@default(now())
+
+	// Empêche un doublon exact (double-clic, deux onglets). Le sens inverse est écarté par findBetween().
+	@@unique([senderId, receiverId])
+}
+
+model	User {
+	id					Int				@id	@default(autoincrement())
+	username			String			@unique
+	email				String			@unique
+	// Nullable : un compte créé via GitHub n'a pas de mot de passe.
+	password			String?
+	avatar				String?
+	bio					String?
+	createdAt			DateTime		@default(now())
+	isVerified          Boolean   		@default(false)
+	verification        String?
+	verificationExpiresAt DateTime?
+	verificationAttempts  Int       	@default(0)
+
+	resetCode			String?
+	resetExpiresAt		DateTime?
+	resetAttempts		Int				@default(0)
+	// 2FA du login par mot de passe : code envoyé par e-mail, haché (login-code.service.ts).
+	loginCode			String?
+	loginCodeExpiresAt	DateTime?
+	loginCodeAttempts	Int				@default(0)
+	// Version des sessions, copiée dans chaque JWT : l'augmenter invalide tous les jetons (après un reset).
+	tokenVersion		Int				@default(0)
+	tutorialDone		Boolean			@default(false)
+	welcomeDone			Boolean			@default(false)
+	sentFShip			Friendship[]	@relation("FriendSender")
+	rcvdFShip			Friendship[]	@relation("FriendReceiver")
+	matchStats			MatchStat[]
+	stats				Stat[]
+	// Compte GitHub lié, null tant qu'aucune connexion GitHub n'a réussi.
+	githubId			String?			@unique
+}
+
+model	Match {
+	id				Int				@id @default(autoincrement())
+	// SOLO / MULTI : une section du panneau Statistiques par mode.
+	mode			GameMode		@default(MULTI)
+	result			MatchResult
+	startedAt		DateTime		@default(now())
+	endedAt			DateTime?
+	clearTimeMs		Int?
+	stats			MatchStat[]
+}
+
+model	MatchStat {
+	id					Int			@id	@default(autoincrement())
+	matchId				Int
+	match				Match		@relation(fields: [matchId], references: [id])
+	// SetNull (pas Cascade) : supprimer son compte ne doit pas amputer le match des autres joueurs.
+	userId				Int?
+	user				User?		@relation(fields: [userId], references: [id], onDelete: SetNull)
+	// Ancien userId, sans clé étrangère : regroupe les lignes d'un même joueur supprimé (summarizeMatch). Jamais affiché.
+	deletedUserId		Int?
+	zone				String
+	damageDealt			Int			@default(0)
+	heartsCollected		Int			@default(0)
+	coinsCollected		Int			@default(0)
+	enemiesKilled		Int			@default(0)
+	deaths				Int			@default(0)
+	// Score du segment, posé sur UNE seule ligne de zone du joueur (0 ailleurs) : la somme reste juste. Peut être négatif.
+	score				Int			@default(0)
+	// true = ligne d'un coéquipier, affichée seulement : ne compte ni dans son historique, ni dans son score,
+	// ni au classement. Sert quand un joueur quitte une run (voir lifecycle.ts recordLeaver).
+	contextOnly			Boolean		@default(false)
+
+	@@unique([matchId, userId, zone])
+	// Historique et leaderboard filtrent sur userId seul : l'unique ci-dessus
+	// (matchId en premier) ne sert pas dans ce cas.
+	@@index([userId])
+}
+
+model	Stat {
+	id					Int				@id	@default(autoincrement())
+	userId				Int
+	// Cascade : cet agrégat ne sert qu'au classement d'un compte existant.
+	user				User			@relation(fields: [userId], references: [id], onDelete: Cascade)
+	// Une ligne par joueur ET par mode (SOLO, MULTI), créée à la volée.
+	mode				GameMode
+	wins				Int				@default(0)
+	losses				Int				@default(0)
+	gamesPlayed			Int				@default(0)
+	// Somme des scores du mode, base du classement (getRanking). Peut être négatif.
+	totalScore			Int				@default(0)
+	// Meilleur score obtenu sur une seule run de ce mode, affiché à côté du total.
+	bestScore			Int				@default(0)
+
+	@@unique([userId, mode])
+	// Classement : tri décroissant sur totalScore, filtré par mode (getRanking).
+	@@index([mode, totalScore(sort: Desc)])
+}
