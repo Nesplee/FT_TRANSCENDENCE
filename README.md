@@ -368,7 +368,7 @@ FT_TRANSCENDENCE/
 <div align="center">
   <img src=".assets/123.png" alt="ft_transcendence grade" width="220px" />
   <br/>
-  <sup><i>Validated in December 2026 · Team project with <a href="https://github.com/daniel149afonso">@daniel149afonso</a>, <a href="https://github.com/RaulBatista1912">@RaulBatista1912</a>, <a href="https://github.com/Rjot90">@Rjot90</a> and <a href="https://github.com/isaiahrbs">@isaiahrbs</a></i></sup>
+  <sup><i>Validated on December 9, 2026 · Team project with <a href="https://github.com/daniel149afonso">@daniel149afonso</a>, <a href="https://github.com/RaulBatista1912">@RaulBatista1912</a>, <a href="https://github.com/Rjot90">@Rjot90</a> and <a href="https://github.com/isaiahrbs">@isaiahrbs</a></i></sup>
 </div>
 
 <img src=".assets/divider.png" width="100%" alt="" />
